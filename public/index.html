@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects Metrics</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f9fafb; color: #111; }
+    header { background: #111827; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 1.2rem; }
+    nav a { color: white; margin-left: 1rem; text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { text-decoration: underline; }
+
+    .container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+    h2 { text-align: center; margin-bottom: 1.5rem; }
+    .grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .card { background: white; padding: 1rem; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .card:hover { transform: translateY(-4px); }
+    .card h3 { margin: 0 0 0.5rem; }
+    .card p { margin: 0 0 1rem; font-size: 0.9rem; color: #555; }
+    .card a { display: inline-block; padding: 0.5rem 1rem; background: #2563eb; color: white; border-radius: 0.5rem; text-decoration: none; font-weight: 500; font-size: 0.9rem; }
+    .card a:hover { background: #1e40af; }
+
+    footer { margin-top: 3rem; padding: 1rem; text-align: center; font-size: 0.85rem; background: #f3f4f6; color: #555; }
+    @media (max-width: 600px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { margin-top: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>🚀 Project Metrics</h1>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <!-- Hero / Intro -->
+  <section class="container">
+    <h2>My Projects Performance Reports</h2>
+    <p style="text-align:center; max-width:600px; margin:0 auto;">
+      This site showcases Lighthouse metrics (Performance, SEO, Accessibility, Best Practices) for my web projects.  
+      Each report demonstrates speed, optimization, and modern web standards.
+    </p>
+  </section>
+
+  <!-- Projects Grid -->
+  <section id="projects" class="container">
+    <div class="grid">
+      <div class="card">
+        <h3>E-commerce Store</h3>
+        <p>Next.js + MongoDB store optimized for speed & SEO.</p>
+        <a href="./ecom-store/lighthouse.html" target="_blank">View Report</a>
+      </div>
+      <div class="card">
+        <h3>E-commerce Store</h3>
+        <p>Next.js + MongoDB store PRODUCT PAGE optimized for speed & SEO.</p>
+        <a href="./ecom-store-product/lighthouse.html" target="_blank">View Report</a>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio built with modern stack.</p>
+        <a href="./portfolio/lighthouse.html" target="_blank">View Report</a>
+      </div>
+      <!-- Add more projects here -->
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <h2>About</h2>
+    <p style="text-align:center; max-width:600px; margin:0 auto;">
+      I’m a full-stack developer passionate about building fast, user-friendly, and SEO-optimized websites.  
+      These reports are proof of my technical work and optimization skills.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Anas Ahmed | Web Development & Optimization
+  </footer>
+</body>
+</html>
